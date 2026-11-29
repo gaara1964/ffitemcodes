@@ -123,7 +123,7 @@ export default function App(){
         <div className="detail"><span>ITEM ID</span><b>{selected.itemID}</b><button onClick={()=>copy(selected.itemID)}> <Copy size={14}/></button></div>
         <div className="detail"><span>ICON ID</span><b>{selected.icon||'—'}</b><button onClick={()=>copy(selected.icon||'')}> <Copy size={14}/></button></div>
         <div className="detail"><span>ITEM TYPE</span><b>{selected.type||'—'}</b></div><div className="detail"><span>RARITY</span><b>{rarity(selected.Rare)[1]}</b></div>
-        <div className="modalactions"><button className="sync" onClick={()=>copy(selected.itemID,'Item ID copied')}><Copy size={14}/> Copy item ID</button><button className="copyall" onClick={()=>share(selected)}>Share item</button><a className="copyall" href={'https://ff-item.netlify.app/?item='+selected.itemID} target="_blank" rel="noreferrer">Source <ExternalLink size={12}/></a></div>
+        <div className="modalactions"><button className="sync" onClick={()=>copy(selected.itemID,'Item ID copied')}><Copy size={14}/> Copy item ID</button><button className="copyall" onClick={()=>share(selected)}>Share item</button><a className="copyall" href="https://info.1964.live/" target="_blank" rel="noreferrer">Creator <ExternalLink size={12}/></a></div>
       </div>
     </section></div>}
     {toast&&<div className="toast"><Check size={15}/>{toast}</div>}
