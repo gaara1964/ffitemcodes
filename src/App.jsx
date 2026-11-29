@@ -80,7 +80,7 @@ export default function App(){
       <a href="/" className="brand" onClick={e=>{e.preventDefault();reset();setSelected(null);}}>
         <span className="logo">FF<span>◆</span></span><span><b>FF ITEM CODES</b><small>THE ITEM ARCHIVE</small></span>
       </a>
-      <div className="top-actions"><span className="live"><i/> LIVE CATALOGUE</span><a href="https://ff-item.netlify.app/" target="_blank" rel="noreferrer">SOURCE <ExternalLink size={12}/></a></div>
+      <div className="top-actions"><span className="live"><i/> LIVE CATALOGUE</span><a href="https://info.1964.live/" target="_blank" rel="noreferrer">CREATOR <ExternalLink size={12}/></a></div>
     </header>
     <main>
       <section className="hero">
@@ -115,7 +115,7 @@ export default function App(){
       </section>
       <aside className="source-note"><b>Always linked to the source</b><span>Item records refresh every five minutes while this page is open. Last sync: {synced?synced.toLocaleTimeString():'waiting'}.</span></aside>
     </main>
-    <footer><b>FF ITEM CODES</b><span>Fan-made item explorer. Not affiliated with Garena or Free Fire.</span><a href="https://github.com/ShahGCreator/icon" target="_blank" rel="noreferrer">Source icon repository <ExternalLink size={12}/></a></footer>
+    <footer><b>FF ITEM CODES</b><span>Made by 1964</span><a href="https://info.1964.live/" target="_blank" rel="noreferrer">1964 Website <ExternalLink size={12}/></a></footer>
     {selected&&<div className="overlay" onMouseDown={e=>{if(e.target===e.currentTarget)setSelected(null);}}><section className="modal">
       <button className="close" onClick={()=>setSelected(null)} aria-label="Close"><X size={18}/></button>
       <div className="modalart"><img src={ICON_CDN+encodeURIComponent(selected.itemID)+'.png'} alt={selected.name||'Item'}/></div>
